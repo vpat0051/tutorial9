@@ -1,0 +1,7 @@
+---
+title: ".gitignore"
+format: html
+editor: visual
+---
+
+.Rproj.user/
